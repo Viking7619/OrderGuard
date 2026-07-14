@@ -1,0 +1,27 @@
+=== ls .claude/agents/ ===
+total 17
+drwxr-xr-x 1 IMPRESOFT+RManca 4096   0 Jul 13 16:42 .
+drwxr-xr-x 1 IMPRESOFT+RManca 4096   0 Jul 13 14:55 ..
+-rw-r--r-- 1 IMPRESOFT+RManca 4096 513 Jul 13 16:42 code-reviewer.md
+-rw-r--r-- 1 IMPRESOFT+RManca 4096 621 Jul 13 15:13 planner.md
+-rw-r--r-- 1 IMPRESOFT+RManca 4096 862 Jul 13 16:42 security-auditor.md
+-rw-r--r-- 1 IMPRESOFT+RManca 4096 660 Jul 13 15:20 server-builder.md
+
+=== /agents command ===
+NOT AVAILABLE: '/agents' is a terminal-dialog slash command that opens an interactive
+terminal panel; this session type explicitly disables it (confirmed via system notice).
+Real proof of subagent wiring will come from an actual Agent tool invocation of the
+'planner' subagent in Step 6, per the plan's own escalation path.
+
+=== Smoke test: Agent tool invocation of subagent 'planner' ===
+Result: ERROR — "Agent type 'planner' not found. Available agents: brand-voice:content-generation,
+brand-voice:conversation-analysis, brand-voice:discover-brand, brand-voice:document-analysis,
+brand-voice:quality-assurance, claude, claude-code-guide, Explore, general-purpose, Plan, statusline-setup"
+
+FINDING: the four custom subagents just created in .claude/agents/ (planner, server-builder,
+security-auditor, code-reviewer) are NOT recognized by the Agent tool in this live session,
+despite the files existing on disk with correct frontmatter. This is the exact failure mode
+flagged at the top of the build plan (Progetto B secondary-session bug), though the more likely
+cause here is that the available-agent-types list is loaded once at session start and not
+hot-reloaded when new .claude/agents/*.md files are added afterward — not necessarily a
+secondary-session issue. This needs a session restart (or reload) to confirm which it is.

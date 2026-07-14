@@ -1,0 +1,14 @@
+=== Folder structure ===
+.
+./.claude
+./.claude/settings.local.json
+./BUILD_PLAN_ProgettoC_OrderGuard.md
+./book-captures
+./book-captures/step1
+./data
+./data/customers.json
+./data/orders.json
+./package-lock.json
+./package.json
+./src
+./tsconfig.json

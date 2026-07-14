@@ -1,0 +1,20 @@
+[
+  { "id": "cust_001", "name": "Ava Thompson", "email": "ava.thompson@example.com", "tier": "gold" },
+  { "id": "cust_002", "name": "Liam Rodriguez", "email": "liam.rodriguez@example.com", "tier": "silver" },
+  { "id": "cust_003", "name": "Sophia Chen", "email": "sophia.chen@example.com", "tier": "platinum" },
+  { "id": "cust_004", "name": "Noah Kim", "email": "noah.kim@example.com", "tier": "bronze" },
+  { "id": "cust_005", "name": "Isabella Novak", "email": "isabella.novak@example.com", "tier": "gold" },
+  { "id": "cust_006", "name": "Mason Patel", "email": "mason.patel@example.com", "tier": "silver" },
+  { "id": "cust_007", "name": "Mia Fitzgerald", "email": "mia.fitzgerald@example.com", "tier": "bronze" },
+  { "id": "cust_008", "name": "Ethan Osei", "email": "ethan.osei@example.com", "tier": "gold" },
+  { "id": "cust_009", "name": "Amelia Rossi", "email": "amelia.rossi@example.com", "tier": "platinum" },
+  { "id": "cust_010", "name": "Lucas Muller", "email": "lucas.muller@example.com", "tier": "silver" },
+  { "id": "cust_011", "name": "Charlotte Dubois", "email": "charlotte.dubois@example.com", "tier": "bronze" },
+  { "id": "cust_012", "name": "James O'Connor", "email": "james.oconnor@example.com", "tier": "gold" },
+  { "id": "cust_013", "name": "Harper Nakamura", "email": "harper.nakamura@example.com", "tier": "silver" },
+  { "id": "cust_014", "name": "Benjamin Silva", "email": "benjamin.silva@example.com", "tier": "bronze" },
+  { "id": "cust_015", "name": "Evelyn Petrov", "email": "evelyn.petrov@example.com", "tier": "platinum" },
+  { "id": "cust_016", "name": "Alexander Haddad", "email": "alexander.haddad@example.com", "tier": "gold" },
+  { "id": "cust_017", "name": "Grace Lindqvist", "email": "grace.lindqvist@example.com", "tier": "silver" },
+  { "id": "cust_018", "name": "Daniel Abara", "email": "daniel.abara@example.com", "tier": "bronze" }
+]

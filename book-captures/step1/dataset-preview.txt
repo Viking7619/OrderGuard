@@ -1,0 +1,44 @@
+=== data/customers.json (first 12 lines) ===
+[
+  { "id": "cust_001", "name": "Ava Thompson", "email": "ava.thompson@example.com", "tier": "gold" },
+  { "id": "cust_002", "name": "Liam Rodriguez", "email": "liam.rodriguez@example.com", "tier": "silver" },
+  { "id": "cust_003", "name": "Sophia Chen", "email": "sophia.chen@example.com", "tier": "platinum" },
+  { "id": "cust_004", "name": "Noah Kim", "email": "noah.kim@example.com", "tier": "bronze" },
+  { "id": "cust_005", "name": "Isabella Novak", "email": "isabella.novak@example.com", "tier": "gold" },
+  { "id": "cust_006", "name": "Mason Patel", "email": "mason.patel@example.com", "tier": "silver" },
+  { "id": "cust_007", "name": "Mia Fitzgerald", "email": "mia.fitzgerald@example.com", "tier": "bronze" },
+  { "id": "cust_008", "name": "Ethan Osei", "email": "ethan.osei@example.com", "tier": "gold" },
+  { "id": "cust_009", "name": "Amelia Rossi", "email": "amelia.rossi@example.com", "tier": "platinum" },
+  { "id": "cust_010", "name": "Lucas Muller", "email": "lucas.muller@example.com", "tier": "silver" },
+  { "id": "cust_011", "name": "Charlotte Dubois", "email": "charlotte.dubois@example.com", "tier": "bronze" },
+
+=== data/orders.json (first 25 lines) ===
+[
+  {
+    "id": "ord_0001",
+    "customerId": "cust_005",
+    "items": [
+      {
+        "sku": "SKU-1006",
+        "name": "Webcam 1080p",
+        "quantity": 1,
+        "unitPrice": 44.99
+      },
+      {
+        "sku": "SKU-1004",
+        "name": "27in Monitor",
+        "quantity": 2,
+        "unitPrice": 249.99
+      }
+    ],
+    "total": 544.97,
+    "status": "delivered",
+    "createdAt": "2026-04-24T12:17:00Z"
+  },
+  {
+    "id": "ord_0002",
+    "customerId": "cust_008",
+
+=== counts ===
+customers: 18
+orders: 46

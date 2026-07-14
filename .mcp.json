@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orderguard": {
+      "command": "node",
+      "args": ["dist/server.js"]
+    }
+  }
+}

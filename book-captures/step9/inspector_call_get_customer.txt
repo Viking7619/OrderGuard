@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"id\":\"cust_003\",\"name\":\"Sophia Chen\",\"email\":\"sophia.chen@example.com\",\"tier\":\"platinum\"}"
+    }
+  ],
+  "isError": false
+}
